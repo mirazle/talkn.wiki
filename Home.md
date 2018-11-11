@@ -20,4 +20,5 @@ _acme-challenge.talkn.io with the following value:
 
 Before continuing, verify the record is deployed.
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Press Enter to Continue
 ```
