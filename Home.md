@@ -5,7 +5,7 @@ Welcome to the talkn wiki!
 
 ```
 ./certbot-auto certonly --manual \
--d *.talkn.io -m mirazle2069@gmail.com --agree-tos --manual-public-ip-logging-ok \
+ -d talkn.io -d *.talkn.io -m mirazle2069@gmail.com --agree-tos --manual-public-ip-logging-ok \
 --preferred-challenges dns-01 \
 --server https://acme-v02.api.letsencrypt.org/directory
 ```
