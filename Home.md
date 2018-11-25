@@ -1,7 +1,7 @@
 Welcome to the talkn wiki!
 
 
-### Setting Letsencrypt(Wildcard)
+### Setting Letsencrypt(root & Wildcard)
 
 ```
 ./certbot-auto certonly --manual \
