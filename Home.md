@@ -57,7 +57,7 @@ https://sterfield.co.jp/programmer/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE
 --server https://acme-v02.api.letsencrypt.org/directory
 ```
 
-Your config zone.conf _acme-challenge
+Your config "zone.conf" _acme-challenge
 ```
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 Please deploy a DNS TXT record under the name
